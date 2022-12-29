@@ -6,7 +6,7 @@ This article is about the Soldier Frog, discribed as the most common frog of the
 
 The Soldier Frog can spawn in every biome in the overworld, as long as there is a solid block underneath the spawning space. Their spawning is classified under the category "monsters", while Frogs contribute to the animal mob cap. They can spawn in groups of 1-2 and have a spawning weight of 9.
 
-On death, there is a 0.1% chance there will spawn a General Frog, hard difficulty changes this number to 1%.
+On death, there is a 0.1% chance there to spawn a [General Frog](https://github.com/minestor14/Frogvasion/wiki/General-Frog), hard difficulty changes this number to 1%.
 
 **Special properties**
 - It has 3.5 hearts and deals 2 hearts of damage by default.
