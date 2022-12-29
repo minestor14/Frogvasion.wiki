@@ -11,7 +11,7 @@ There is also another way to spawn this frog, when hitting another hostile frog 
 **Special properties**
 - This frog grows 1 size everytime they attack an entity. 
 - It has 5 hearts and deals 1 heart of damage at size 1.
-- The bigger they get, the more health they have and damage they inflict. Its attack damage is determined by following formula: {size}/2+0.5
+- The bigger they get, the more health they have and damage they inflict. Its attack damage is determined by following formula: {size}/2+0.5. Their max healt follows the formula: {size}+9
 - Players and Slimes are potential targets to this frog at size 1 and it will try to attack. From size 6, it will also target all animals, from size 11 all hostile entities are also included.
 - If another Growing Frog is nearby attacked, the frog will target the attacker, no matter what type of mob it is. Althoug it can target another Growing Frog if big enough, it will never trigger a group response.
 - It has a reach of 2 blocks, but will pathfind to 1.75 blocks of its target.
