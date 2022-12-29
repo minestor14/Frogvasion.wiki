@@ -2,7 +2,7 @@
 
 **Obtaining**
 
-This effect is gotten through putting Enhanced Mutagen in a brewing stand combined with awkward potions.
+This effect is gotten through putting [Enhanced Mutagen](https://github.com/minestor14/Frogvasion/wiki/Enhanced-Mutagen) in a brewing stand combined with awkward potions.
 
 **Uses**
 
