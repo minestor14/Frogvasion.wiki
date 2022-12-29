@@ -6,7 +6,7 @@ This article is about the Growing Frog, which grows the more it eats.
 
 The Growing Frog can spawn in the biomes: SNOWY_TAIGA, TAIGA, OLD_GROWTH_SPRUCE_TAIGA and OLD_GROWTH_PINE_TAIGA, as long as there is a solid block underneath the spawning space. Their spawning is classified under the category "monsters", while Frogs contribute to the animal mob cap. They can spawn in groups of 1-2 and have a spawning weight of 3.
 
-There is also another way to spawn this frog, when hitting another hostile frog (no General Frog and Tadpole Rocket included) with a splash potion of Improved, a Growing Frog will take its place.
+There is also another way to spawn this frog, when hitting another hostile frog (no General Frog and Tadpole Rocket included) with a splash potion of [Improved](https://github.com/minestor14/Frogvasion/wiki/Improved), a Growing Frog will take its place.
 
 **Special properties**
 - This frog grows 1 size everytime they attack an entity. 
