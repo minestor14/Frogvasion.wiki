@@ -10,5 +10,5 @@ The Armed Frog spawns anywhere in swamps and mangrove swamps, as long as there i
 - It has 5 hearts.
 - Players are targets to this frog and it will try to attack.
 - If another Armed Frog is nearby attacked, the frog will target the attacker, no matter what type of mob it is.
-- It wants to pathfind away from the player while he shoots his 20 Tadpole Rockets at the player. This will fail if there are more than 50 entities inside a 100x100x100 radius centered on the Armed Frog.
+- It wants to pathfind away from the player while he shoots his 20 [Tadpole Rockets](https://github.com/minestor14/Frogvasion/wiki/Tadpole-Rocket) at the player. This will fail if there are more than 50 entities inside a 100x100x100 radius centered on the Armed Frog.
 - On death, it will launch another 10 Tadpole Rockets, but same requirements apply as given above.
