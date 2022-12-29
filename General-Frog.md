@@ -4,7 +4,7 @@ This article is about the General Frog, a miniboss.
 
 **Spawning**
 
-On death of a Soldier Frog, there is a 0.1% chance there will spawn a General Frog, hard difficulty changes this number to 1%. There are no other ways to spawn a General Frog
+On death of a [Soldier Frog](https://github.com/minestor14/Frogvasion/wiki/Soldier-Frog), there is a 0.1% chance there will spawn a General Frog, hard difficulty changes this number to 1%. There are no other ways to spawn a General Frog
 
 **Special properties**
 - It has 12.5 hearts and deals 4 hearts of damage by default.
