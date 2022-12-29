@@ -3,6 +3,7 @@ Welcome to the Frogvasion wiki!
 This is a place where you can learn more about an item, block or mob from Frogvasion.
 
 Investigate the Frogs:
+
 [The Soldier Frog](https://github.com/minestor14/Frogvasion/wiki/Soldier-Frog)
 
 [The Armed Frog](https://github.com/minestor14/Frogvasion/wiki/Armed-Frog)
