@@ -14,7 +14,7 @@ Investigate the Frogs:
 
 [The Grappling Frog](https://github.com/minestor14/Frogvasion/wiki/Grappling-Frog)
 
-[The Explosive Frog](https://github.com/minestor14/Frogvasion/wiki/Explosive-Frog)
-
 [The Growing Frog](https://github.com/minestor14/Frogvasion/wiki/Growing-Frog)
+
+[The Explosive Frog](https://github.com/minestor14/Frogvasion/wiki/Explosive-Frog)
 
