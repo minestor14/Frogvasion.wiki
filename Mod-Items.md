@@ -4,9 +4,13 @@
 
 [Empty Frog Ghost](https://github.com/minestor14/Frogvasion/wiki/Empty-Frog-Ghost)
 
+[Frog Ghosts](https://github.com/minestor14/Frogvasion/wiki/Frog-Ghosts)
+
 [Enhanced Mutagen](https://github.com/minestor14/Frogvasion/wiki/Enhanced-Mutagen)
 
 [Grappling Tongue](https://github.com/minestor14/Frogvasion/wiki/Grappling-Tongue)
 
 [Slime-like Goo](https://github.com/minestor14/Frogvasion/wiki/Slime-like-Goo)
+
+
 
