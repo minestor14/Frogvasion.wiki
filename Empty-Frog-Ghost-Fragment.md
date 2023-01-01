@@ -19,4 +19,4 @@ You can craft an Empty Frog Ghost Fragment by putting Frog Hide in the corners o
                     
 **Usages**
 
-This item is used to craft the [Conversion Pedestal](https://github.com/minestor14/Frogvasion/wiki/Conversion-Pedestal) and the Empty Frog Ghost.    
+This item is used to craft the [Conversion Pedestal](https://github.com/minestor14/Frogvasion/wiki/Conversion-Pedestal) and the [Empty Frog Ghost](https://github.com/minestor14/Frogvasion/wiki/Empty-Frog-Ghost).    
