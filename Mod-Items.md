@@ -12,5 +12,7 @@
 
 [Slime-like Goo](https://github.com/minestor14/Frogvasion/wiki/Slime-like-Goo)
 
+[Frog Hide](https://github.com/minestor14/Frogvasion/wiki/Frog-Hide)
+
 
 
