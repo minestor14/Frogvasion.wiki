@@ -14,5 +14,7 @@
 
 [Frog Hide](https://github.com/minestor14/Frogvasion/wiki/Frog-Hide)
 
+[Spine](https://github.com/minestor14/Frogvasion/wiki/Spine)
+
 
 
