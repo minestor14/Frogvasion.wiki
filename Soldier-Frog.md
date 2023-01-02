@@ -15,5 +15,5 @@ On death, there is a 0.1% chance there to spawn a [General Frog](https://github.
 - If another Soldier Frog is nearby attacked, the frog will target the attacker, no matter what type of mob it is.
 - It has a reach of 2 blocks, but will pathfind to 1.75 blocks of its target.
 
-[Soldier Frog](https://media.forgecdn.net/attachments/590/186/soldier_frog_screenshot.PNG)
+![Soldier Frog](https://media.forgecdn.net/attachments/590/186/soldier_frog_screenshot.PNG)
 
