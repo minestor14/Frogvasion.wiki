@@ -13,3 +13,5 @@
 [The Growing Frog](https://github.com/minestor14/Frogvasion/wiki/Growing-Frog)
 
 [The Explosive Frog](https://github.com/minestor14/Frogvasion/wiki/Explosive-Frog)
+
+[The Ender Frog](https://github.com/minestor14/Frogvasion/wiki/Ender-Frog)
